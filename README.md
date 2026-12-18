@@ -42,3 +42,13 @@ React 18 · Vite 5 · Tailwind CSS 3 · React Router 6 · Lucide icons · Vitest
 
 Carlos Daniel Ribeiro Rocha — [GitHub](https://github.com/CarlosDRRocha) ·
 [LinkedIn](https://www.linkedin.com/in/carlos-daniel-ribeiro-rocha-3a3791255/)
+
+## Live demo (GitHub Pages)
+
+The app is published at https://CarlosDRRocha.github.io/React-Vite-Tailwind/
+via GitHub Actions (`.github/workflows/pages.yml`): every push to `main`
+builds with `VITE_BASE_PATH=/React-Vite-Tailwind/` and deploys to Pages.
+Routing uses `HashRouter`, so refresh/deep links work on static hosting.
+Public API integrations (holidays, sample tasks, quote) work in the demo;
+the Java backend section only lists events when `VITE_API_URL` points to a
+running API (local development).

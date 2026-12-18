@@ -2,10 +2,11 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import App from "./App.jsx";
 import "./index.css";
-import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import { createHashRouter, RouterProvider } from "react-router-dom";
 import TaskPage from "./pages/TaskPage.jsx";
 
-const router = createBrowserRouter([
+// HashRouter: funciona no GitHub Pages (subpath + refresh sem 404)
+const router = createHashRouter([
   {
     path: "/",
     element: <App />,
