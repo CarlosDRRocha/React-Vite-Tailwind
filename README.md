@@ -1,8 +1,25 @@
-# React + Vite
+# Task Manager — React + Vite + Tailwind CSS
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![CI](https://github.com/CarlosDRRocha/React-Vite-Tailwind/actions/workflows/ci.yml/badge.svg)](https://github.com/CarlosDRRocha/React-Vite-Tailwind/actions/workflows/ci.yml)
 
-Currently, two official plugins are available:
+A task manager built with **React 18**, **Vite** and **Tailwind CSS**:
+create, complete and delete tasks, open a task detail page with routing
+(React Router), and persistence in `localStorage` so tasks survive reloads.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Running locally
+
+```bash
+npm ci
+npm run dev       # http://localhost:5173
+npm run build     # production build
+npm run lint
+```
+
+## Stack
+
+React 18 · Vite 5 · Tailwind CSS 3 · React Router 6 · Lucide icons
+
+## Author
+
+Carlos Daniel Ribeiro Rocha — [GitHub](https://github.com/CarlosDRRocha) ·
+[LinkedIn](https://www.linkedin.com/in/carlos-daniel-ribeiro-rocha-3a3791255/)
